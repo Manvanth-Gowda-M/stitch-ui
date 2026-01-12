@@ -1,0 +1,10 @@
+:root {
+    --stitch-primary: #6366f1;
+    --stitch-secondary: #ec4899;
+    --stitch-bg: #0f172a;
+    --stitch-text: #f8fafc;
+    --stitch-radius: 8px;
+    --stitch-spacing-sm: 8px;
+    --stitch-spacing-md: 16px;
+    --stitch-spacing-lg: 24px;
+}
