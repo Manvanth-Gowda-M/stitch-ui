@@ -1,0 +1,6 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--stitch-text);
+    background: var(--stitch-bg);
+}
+h1, h2, h3 { font-weight: 700; margin-bottom: var(--stitch-spacing-md); }
